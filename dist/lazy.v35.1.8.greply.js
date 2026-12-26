@@ -874,7 +874,7 @@ _grChkRow('pyEnabled', '开启多字卡回复', _grBhOn('pyEnabled'))
 + '<div class="gr-sub">拼接符号（至少留一枚）</div><div class="gr-chips" data-gr-punct>' + punct + '</div>'
 + _grChkRow('csNormal', '让对方继续说 · 按正常回复时间', _grBhOn('csNormal'))
 + _grChkRow('csTriggerName', '点顶部昵称触发继续说', _grBhOn('csTriggerName')))
-+ _grCard('回复时夹带', '表情包 · 图片 · 语音 · 撤回',
++ _grCard('回复时夹带', '表情包 · 图片 · 撤回',
 _grNumRow('touchProb', '拍一拍概率（%）', _grNumV('touchProb'))
 + _grNumRow('stickerProb', '表情包概率（%）', _grNumV('stickerProb'))
 + _grChkRow('tsEnabled', '表情包／图片附带文字', _grBhOn('tsEnabled'))
@@ -885,7 +885,7 @@ _grNumRow('touchProb', '拍一拍概率（%）', _grNumV('touchProb'))
 + _grChipsRow('emojiBigMode', [['0', '随机'], ['1', '固定大表情'], ['2', '固定小表情']], String(_grBhV('emojiBigMode', 0)), 'emoji 大小模式')
 + _grNumRow('kaomojiProb', '颜文字概率（%）', _grNumV('kaomojiProb'))
 + _grNumRow('imageProb', '图片概率（%）', _grNumV('imageProb'))
-+ _grNumRow('voiceProb', '语音概率（%）', _grNumV('voiceProb'))
+//+ _grNumRow('voiceProb', '语音概率（%）', _grNumV('voiceProb'))
 + _grNumRow('quoteProb', '引用概率（%）', _grNumV('quoteProb'))
 + _grNumRow('rcProb', '撤回概率（%）', _grNumV('rcProb'))
 + _grNumRow('rcRefix', '撤回补发概率（%）', _grNumV('rcRefix'))
